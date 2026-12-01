@@ -1,7 +1,7 @@
 /* Venza Garage: presentation only. Saved records and calculations stay in the app engine. */
 (function(){
   'use strict';
-  const titles={dash:['Your garage','2021 Toyota Venza · Hybrid AWD'],log:['Service history','Every visit, part and receipt in one place.'],add:['Log a service','Keep your next reminder accurate.'],upcoming:['Maintenance schedule','See what is due and what needs attention.'],parts:['Parts & supplies','Your inventory, purchase sources and service essentials.'],guides:['DIY guides','Find the steps and specifications for your next service.'],warranty:['Warranty coverage','Vehicle protection and service contacts.'],specs:['Vehicle reference','Specifications and service essentials.'],backup:['Settings & cloud','Your account, cloud saves and data controls.'],printlog:['Service report','Prepare a clean record for your files or service shop.']};
+  const titles={dash:['Your garage','2021 Toyota Venza · Hybrid AWD'],log:['Service history','Every visit, part and receipt in one place.'],add:['Log a service','Keep your next reminder accurate.'],upcoming:['Maintenance schedule','See what is due and what needs attention.'],parts:['Parts & supplies','Your inventory, purchase sources and service essentials.'],guides:['DIY guides','Find the steps and specifications for your next service.'],warranty:['Warranty coverage','Vehicle protection and service contacts.'],specs:['Vehicle reference','Specifications and service essentials.'],backup:['Settings & backup','Saved on this device. Back up to Files or iCloud Drive.'],printlog:['Service report','Prepare a clean record for your files or service shop.']};
   const icon=path=>'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">'+path+'</svg>';
   const icons={dash:'<path d="m3 10 9-7 9 7v10H3Z"/><path d="M9 20v-7h6v7"/>',log:'<rect x="5" y="3" width="14" height="18" rx="2"/><path d="M9 8h6M9 12h6M9 16h4"/>',upcoming:'<rect x="3" y="5" width="18" height="16" rx="3"/><path d="M7 3v4M17 3v4M3 11h18m-11 5 2 2 4-4"/>',parts:'<path d="m12 3 9 5v9l-9 5-9-5V8Z"/><path d="m3 8 9 5 9-5m-9 5v9m-4-16 9 5"/>'};
   const q=s=>document.querySelector(s);
@@ -9,7 +9,7 @@
     const page=document.getElementById('page-'+id);if(!page)return;
     const header=document.createElement('div');header.className='garage-page-heading';
     const copy=document.createElement('div'),h=document.createElement('h1'),p=document.createElement('p');h.textContent=title;p.textContent=subtitle;copy.append(h,p);header.append(copy);page.prepend(header);
-    if(id==='dash'){const b=document.createElement('button');b.className='garage-cloud-pill';b.id='cloudStatusInline';b.type='button';b.onclick=()=>go('backup');b.textContent='Connect cloud';header.append(b);}
+    if(id==='dash'){const b=document.createElement('button');b.className='garage-cloud-pill';b.id='deviceStorageStatus';b.type='button';b.onclick=()=>go('backup');b.textContent='Saved on device';header.append(b);}
   });
   document.querySelectorAll('.nav-btn[data-page]').forEach(b=>{
     if(!icons[b.dataset.page])return;
@@ -17,7 +17,6 @@
   });
   const more=q('#garageMoreLabel');if(more)more.innerHTML=icon('<circle cx="5" cy="12" r="1"/><circle cx="12" cy="12" r="1"/><circle cx="19" cy="12" r="1"/>')+'<span>More</span>';
   const logo=q('.header-logo');if(logo)logo.innerHTML='<span class="garage-brand-mark">'+icon('<path d="m5 10 2-5h10l2 5M3 10h18v8H3Zm3 8v2m12-2v2M6 14h2m8 0h2"/>')+'</span><span>Venza<span class="garage-brand-accent"> Garage</span><small>YOUR MAINTENANCE COMPANION</small></span>';
-  const cloud=q('.garage-cloud-card');if(cloud){const settings=q('#page-backup');settings.insertBefore(cloud,settings.children[1]);}
   const home=q('#page-dash'),hero=q('#page-dash .hero'),gauges=q('#page-dash .gauges'),quick=q('.garage-quick-actions');
   if(hero&&gauges){const overview=document.createElement('div');overview.className='garage-overview';home.insertBefore(overview,hero);overview.append(hero,gauges);if(quick)overview.after(quick);}
   const specs=[...home.querySelectorAll('.section-label')].find(el=>el.textContent==='Quick Specs');

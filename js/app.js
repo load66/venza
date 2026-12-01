@@ -35,9 +35,9 @@
    ────────────────────────────────────
 */
 const VIN         = 'JTEAAAAAH8MJ062382';
-const APP_VERSION = '1.8.0';
-const APP_BUILD   = '2026.10.14.2';
-const APP_UPDATED = 'Oct 14, 2026';
+const APP_VERSION = '1.8.1';
+const APP_BUILD   = '2026.12.01.1';
+const APP_UPDATED = 'Dec 1, 2026';
 const APP_VERSION_LABEL = `v${APP_VERSION} · ${APP_UPDATED}`;
 const APP_VERSION_KEY = 'vz_app_version_seen';
 const LAST_SVC_MI = 68187;   // mileage of last oil change
@@ -3386,7 +3386,7 @@ function generatePrint(){
     </div>
     <div class="declaration">
       <p>I, <strong>${owner}</strong>, hereby certify that the vehicle identified above has been maintained according to the manufacturer's recommended maintenance schedule as outlined in the <strong>2021 Toyota Venza Warranty &amp; Maintenance Guide</strong>.</p>
-      <p>All services listed in this record were performed using <strong>manufacturer-specified fluids, filters, and components</strong> per Toyota OEM specifications. Oil changes were performed using <strong>SAE 0W-16 Full Synthetic motor oil (ILSAC GF-6B / API SP)</strong> with genuine Toyota oil filter part #90915-YZZN1, as specified by Toyota for this vehicle.</p>
+      <p>All services listed in this record were performed using <strong>manufacturer-specified fluids, filters, and components</strong> per Toyota OEM specifications. Oil changes were performed using <strong>SAE 0W-16 Full Synthetic motor oil (ILSAC GF-6B / API SP)</strong> with the oil filters identified in each service entry.</p>
       <p><strong>Per the 2021 Toyota Venza Warranty &amp; Maintenance Guide, Page 31:</strong> <em>"Maintenance and repair services may be performed by you or by any automotive service provider you choose. Toyota will not deny a warranty claim solely because you used a service provider other than a Toyota dealership for maintenance and repairs."</em></p>
     </div>
 

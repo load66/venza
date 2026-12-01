@@ -2,7 +2,7 @@
 <!-- Venza Garage restructured build: CSS/JS split for faster updates. -->
 <html lang="en">
 <head>
-<script>if(!window.VenzaCloud)location.replace('./index.html'+location.search);</script>
+<script>if(location.pathname.endsWith('/venza.html'))location.replace('./index.html'+location.search);</script>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
 <meta name="apple-mobile-web-app-capable" content="yes">
@@ -14,8 +14,8 @@
 <meta http-equiv="Expires" content="0">
 <title>Venza Garage</title>
 <meta name="application-name" content="Venza Garage">
-<link rel="stylesheet" href="./css/style.css?v=1.8.0">
-<link rel="stylesheet" href="./css/design.css?v=1.8.0">
+<link rel="stylesheet" href="./css/style.css?v=1.8.1">
+<link rel="stylesheet" href="./css/design.css?v=1.8.1">
 
 </head>
 <body>
@@ -56,7 +56,7 @@
         <button class="nav-btn" data-page="warranty" onclick="go('warranty')">Warranty</button>
         <button class="nav-btn" data-page="specs" onclick="go('specs')">Vehicle specs</button>
         <div class="garage-menu-heading">Records &amp; settings</div>
-        <button class="nav-btn" data-page="backup" onclick="go('backup')">Settings &amp; cloud</button>
+        <button class="nav-btn" data-page="backup" onclick="go('backup')">Settings &amp; backup</button>
         <button class="nav-btn" data-page="printlog" onclick="go('printlog')">Print service history</button>
       </div>
     </details>
@@ -71,20 +71,6 @@
     <button class="garage-action" onclick="openMiModal()">Update mileage</button>
   </div>
 
-  <div class="garage-cloud-card">
-    <div class="garage-cloud-heading">Automatic cloud save</div>
-    <div id="cloudStatus" role="status" aria-live="polite">Sign in once to enable automatic cloud saves.</div>
-    <form id="cloudSignIn" onsubmit="VenzaCloud.signIn(event)">
-      <p class="garage-cloud-intro">Use your Trading Journal account. Your service history, parts, mileage and receipts follow you to a new phone.</p>
-      <label>Email<input name="email" type="email" autocomplete="username" required></label>
-      <label>Password<input name="password" type="password" autocomplete="current-password" required></label>
-      <button class="garage-action garage-action-primary" type="submit">Sign in &amp; connect garage</button>
-    </form>
-    <div id="cloudConflict" hidden>
-      <button class="garage-action" onclick="VenzaCloud.loadCloud()">Load cloud copy</button>
-      <button class="garage-action" onclick="VenzaCloud.useDevice()">Use this device’s copy</button>
-    </div>
-  </div>
 
   <div class="hero">
     <div class="hero-label" id="dHeroLabel">⭐ True Next Due</div>
@@ -932,13 +918,13 @@
 
   <div class="alert blue">
     <div class="alert-icon">📱</div>
-    <div><strong>New phone or lost phone?</strong> Sign in on Home with your Trading Journal account to load your saved cloud records. On your current phone, wait for <strong>Cloud saved</strong> before switching devices. File export below is optional.</div>
+    <div><strong>Saved on this device.</strong> No account or cloud connection is required. Export a backup to Files → iCloud Drive after changes. To move phones, import that backup on the new phone. Browser data alone will not recover a lost phone.</div>
   </div>
 
-  <div class="section-label">Optional File Export</div>
+  <div class="section-label">Backup to Files / iCloud Drive</div>
   <div class="form-section">
     <div class="form-title" style="margin-bottom:8px">Export All Data</div>
-    <p style="font-size:13px;color:var(--text2);margin-bottom:14px;line-height:1.6">Automatic cloud saves run after you sign in. Export a JSON file only when you want a separate copy or need to transfer records for editing.</p>
+    <p style="font-size:13px;color:var(--text2);margin-bottom:14px;line-height:1.6">Your records save automatically in this browser. Download a JSON backup and save it to iCloud Drive using Files. iCloud backup is manual; this app does not upload your records.</p>
     <button class="btn-primary" onclick="exportData()">⬇ Export / Download Backup</button>
   </div>
 
@@ -1067,7 +1053,7 @@
     </div>
 
     <div class="form-title" style="color:var(--toyota);margin-bottom:8px">Reset to Factory Data</div>
-    <p style="font-size:13px;color:var(--text2);margin-bottom:14px;line-height:1.6">Replaces your records with the app’s factory data. When cloud saving is connected, this change also replaces your saved cloud records.</p>
+    <p style="font-size:13px;color:var(--text2);margin-bottom:14px;line-height:1.6">Replaces this device’s records with the app’s factory data. Export a backup before resetting.</p>
     <button class="btn-ghost" style="border-color:rgba(235,10,30,.4);color:var(--toyota)" onclick="resetData()">🗑 Reset All Data</button>
   </div>
 </div>
@@ -1159,9 +1145,9 @@
 </div>
 
 <div class="toast" id="toast"></div>
-<script src="./js/app.js?v=1.8.0"></script>
-<script src="./js/update.js?v=1.8.0"></script>
-<script src="./js/design.js?v=1.8.0"></script>
-<script>VenzaCloud.start();</script>
+<script src="./js/app.js?v=1.8.1"></script>
+<script src="./js/update.js?v=1.8.1"></script>
+<script src="./js/design.js?v=1.8.1"></script>
+
 </body>
 </html>

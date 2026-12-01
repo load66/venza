@@ -1,7 +1,7 @@
 {
-  "version": "1.8.0",
-  "build": "2026.10.14.2",
-  "updated": "Oct 14, 2026",
+  "version": "1.8.1",
+  "build": "2026.12.01.1",
+  "updated": "Dec 1, 2026",
   "entrypoints": [
     "index.html",
     "venza.html"
@@ -16,12 +16,12 @@
     "./js/updates/spark-plug-stock-fix-20260915.js",
     "./js/updates/restock-source-ui-20260915.js",
     "./js/updates/toyota-filter-restock-link-20260915.js",
+    "./js/updates/oil-service-20261201.js",
     "./js/updates/cloud-version-20261014.js"
   ],
   "notes": [
-    "Complete midnight navy redesign aligned with Bonus Tracker, with compact mobile bottom navigation.",
-    "Cloud sign-in moves to Settings; Home shows a compact connection and save-status indicator.",
-    "New service-history search, guide search, recent-maintenance cards, and collapsible reference sections.",
-    "Service reminders missing a date are clearly marked for review."
+    "Device-only storage with no email, password or cloud synchronization.",
+    "Manual JSON backup and restore using Files or iCloud Drive.",
+    "DIY oil and Bosch 3311 filter service recorded Dec 1, 2026 at 73,026 miles; existing stock deducted once."
   ]
 }
