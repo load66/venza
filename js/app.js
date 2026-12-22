@@ -35,9 +35,9 @@
    ────────────────────────────────────
 */
 const VIN         = 'JTEAAAAAH8MJ062382';
-const APP_VERSION = '1.8.1';
-const APP_BUILD   = '2026.12.01.1';
-const APP_UPDATED = 'Dec 1, 2026';
+const APP_VERSION = '1.8.2';
+const APP_BUILD   = '2026.12.22.1';
+const APP_UPDATED = 'Dec 22, 2026';
 const APP_VERSION_LABEL = `v${APP_VERSION} · ${APP_UPDATED}`;
 const APP_VERSION_KEY = 'vz_app_version_seen';
 const LAST_SVC_MI = 68187;   // mileage of last oil change
