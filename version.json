@@ -1,7 +1,7 @@
 {
-  "version": "1.8.1",
-  "build": "2026.12.01.1",
-  "updated": "Dec 1, 2026",
+  "version": "1.8.2",
+  "build": "2026.12.22.1",
+  "updated": "Dec 22, 2026",
   "entrypoints": [
     "index.html",
     "venza.html"
@@ -17,11 +17,12 @@
     "./js/updates/restock-source-ui-20260915.js",
     "./js/updates/toyota-filter-restock-link-20260915.js",
     "./js/updates/oil-service-20261201.js",
+    "./js/updates/tire-rotation-20261222.js",
     "./js/updates/cloud-version-20261014.js"
   ],
   "notes": [
-    "Device-only storage with no email, password or cloud synchronization.",
-    "Manual JSON backup and restore using Files or iCloud Drive.",
-    "DIY oil and Bosch 3311 filter service recorded Dec 1, 2026 at 73,026 miles; existing stock deducted once."
+    "Logged no-charge four-wheel tire rotation and balance at 74,244 miles (Dec 22, 2026).",
+    "Preserved the existing maintenance records, inventory and newer mileage readings.",
+    "Recorded tire pressures, tread depth, lug torque, TPMS reset and receipt's re-torque instruction."
   ]
 }
